@@ -1,3 +1,3 @@
-# Portfolio
+# SQL Database Creation example
 
-This is a portfolio showcasing some of my abilities. This is done as a basic example in case a recruiter is looking for certain tasks to be accomplish. 
+This is the basic creation of a sql database.
